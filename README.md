@@ -1,39 +1,40 @@
-![HyperOS-Home-Indicator · 1.0](cover.svg)
+<p align="center"><img src="cover.svg" width="680" alt="HyperOS Home Indicator cover"></p>
 
-# HyperOS-Home-Indicator
+# HyperOS Home Indicator — gesture navigation bar styling
 
-[Русский](#русский) · [English](#english) · **[Релиз / Release 1.0](https://github.com/mchipta/HyperOS-Home-Indicator/releases/tag/v1.0)** · [SHA-256](SHA256SUMS.txt)
+Restyles the stock gesture handle and adjusts when it is visible. It does not replace navigation gestures or the lock-screen swipe.
 
-## Русский
+[![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Home-Indicator?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Home-Indicator/stargazers)
 
-> Полоска жестов в стиле iOS, которая не висит постоянно.
+**[Download APK](https://github.com/mchipta/HyperOS-Home-Indicator/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
-Меняет штатный индикатор навигации. Не перехватывает жесты и не заменяет свайп на экране блокировки.
+## Install & activate
 
-**Установка**
+1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Home-Indicator/releases/latest) as an Android app.
+2. In **LSPosed → Modules**, enable **HyperOS Home Indicator** and select only `com.android.systemui`.
+3. Reboot the phone. Check with **gesture navigation** enabled, not three-button navigation. Leave any separate lock-screen gesture mod in charge of the lock screen.
 
-Установи APK, включи его в LSPosed и выбери только `com.android.systemui`. После включения перезагрузи телефон. Если у тебя есть отдельный мод жестов блокировки, экраном блокировки продолжает управлять он.
+## Compatibility & rollback
 
-Целевая сборка: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
+**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
 
-Откат: Отключи этот модуль в LSPosed и перезапусти нужный процесс или телефон.
+**Rollback:** Disable this module in LSPosed and reboot.
 
-mchipta. Независимый проект, не связан с Xiaomi или Apple.
+<details>
+<summary><strong>Русская версия</strong></summary>
 
----
+Меняет оформление и видимость штатной полоски. Не подменяет жесты навигации и разблокировки.
 
-## English
+**Установка и активация**
 
-> An iOS-inspired gesture indicator that gets out of the way.
+1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Home-Indicator/releases/latest) как обычное приложение.
+2. В **LSPosed → Модули** включи **HyperOS Home Indicator** и отметь только `com.android.systemui`.
+3. Перезагрузи телефон. Проверь в режиме **жестов**, а не трёх кнопок. Если стоит отдельный мод жестов экрана блокировки, оставь управление за ним.
 
-Changes the stock navigation handle. It does not intercept gestures or replace the lock-screen swipe.
+**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
 
-**Installation**
+**Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
 
-Install the APK, enable it in LSPosed, and select only `com.android.systemui`. After enabling it, reboot the phone. If you also use a lock-screen gesture mod, leave that mod in charge of the lock screen.
+</details>
 
-Target: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
-
-Rollback: Disable this module in LSPosed and restart the affected process or reboot.
-
-mchipta. Independent project, not affiliated with Xiaomi or Apple.
+[Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
