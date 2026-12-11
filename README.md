@@ -8,6 +8,12 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 
 **[Download APK](https://github.com/mchipta/HyperOS-Home-Indicator/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
+## Preview
+
+<p align="center"><img src="preview.svg" width="700" alt="HOME INDICATOR illustrative preview, not a device screenshot"></p>
+
+*Illustration of the feature, not a screenshot from a device.*
+
 ## Install & activate
 
 1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Home-Indicator/releases/latest) as an Android app.
@@ -38,3 +44,7 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 </details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
+
+## More modules
+
+[Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · [Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
