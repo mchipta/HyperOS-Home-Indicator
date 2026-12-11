@@ -1,6 +1,10 @@
+# HyperOS Home Indicator — gesture navigation bar styling
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="cover.svg" width="680" alt="HyperOS Home Indicator cover"></p>
 
-# HyperOS Home Indicator — gesture navigation bar styling
+## English
 
 Restyles the stock gesture handle and adjusts when it is visible. It does not replace navigation gestures or the lock-screen swipe.
 
@@ -26,8 +30,9 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 
 **Rollback:** Disable this module in LSPosed and reboot.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 Меняет оформление и видимость штатной полоски. Не подменяет жесты навигации и разблокировки.
 
@@ -40,8 +45,6 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 **Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
 
 **Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
-
-</details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
 
