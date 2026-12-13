@@ -1,7 +1,5 @@
 # HyperOS Home Indicator — gesture navigation bar styling
 
-**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
-
 [![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)
 
 **[English](#english) · [Русская версия](#русская-версия)**
@@ -28,9 +26,7 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 2. In **LSPosed → Modules**, enable **HyperOS Home Indicator** and select only `com.android.systemui`.
 3. Reboot the phone. Check with **gesture navigation** enabled, not three-button navigation. Leave any separate lock-screen gesture mod in charge of the lock screen.
 
-## Compatibility & rollback
-
-**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
+## Rollback
 
 **Rollback:** Disable this module in LSPosed and reboot.
 
@@ -46,8 +42,6 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 2. В **LSPosed → Модули** включи **HyperOS Home Indicator** и отметь только `com.android.systemui`.
 3. Перезагрузи телефон. Проверь в режиме **жестов**, а не трёх кнопок. Если стоит отдельный мод жестов экрана блокировки, оставь управление за ним.
 
-**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
-
 **Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
@@ -55,3 +49,5 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 ## More modules
 
 [Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · [Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+
+**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
