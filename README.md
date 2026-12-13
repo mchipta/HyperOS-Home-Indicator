@@ -4,7 +4,7 @@
 
 **[English](#english) · [Русская версия](#русская-версия)**
 
-<p align="center"><img src="cover.svg" width="680" alt="HyperOS Home Indicator cover"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mchipta/HyperOS-Lab/main/covers/home-indicator.jpg" width="680" alt="HyperOS Home Indicator cover"></p>
 
 ## English
 
@@ -12,7 +12,7 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Home-Indicator?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Home-Indicator/stargazers)
 
-**[Download APK](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Lab)
 
 ## Preview
 
@@ -22,7 +22,7 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 
 ## Install & activate
 
-1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) as an Android app.
+1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13) as an Android app.
 2. In **LSPosed → Modules**, enable **HyperOS Home Indicator** and select only `com.android.systemui`.
 3. Reboot the phone. Check with **gesture navigation** enabled, not three-button navigation. Leave any separate lock-screen gesture mod in charge of the lock screen.
 
@@ -38,7 +38,7 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 
 **Установка и активация**
 
-1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) как обычное приложение.
+1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13) как обычное приложение.
 2. В **LSPosed → Модули** включи **HyperOS Home Indicator** и отметь только `com.android.systemui`.
 3. Перезагрузи телефон. Проверь в режиме **жестов**, а не трёх кнопок. Если стоит отдельный мод жестов экрана блокировки, оставь управление за ним.
 
@@ -48,6 +48,6 @@ Restyles the stock gesture handle and adjusts when it is visible. It does not re
 
 ## More modules
 
-[Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · [Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+[Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · [Settings Layout](https://github.com/mchipta/HyperOS-Settings-Layout) · **[Full module catalog](https://github.com/mchipta/HyperOS-Lab)**
 
 **Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
